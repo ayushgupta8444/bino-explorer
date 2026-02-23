@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bino Use-Case Explorer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+  <div class="max-w-3xl mx-auto p-6">
+    <h1 class="text-3xl font-bold text-center mb-2">Bino Use-Case Explorer</h1>
+    <p class="text-center text-gray-600 mb-6">
+      Tap any prompt below to try Bino search directly on WhatsApp
+    </p>
+
+    <div class="grid gap-4">
+
+      <button onclick="openWhatsApp('Best PG near Hebbal under 8k')"
+        class="p-4 bg-white rounded-xl shadow hover:shadow-lg text-left">
+        🏠 Find PG near Hebbal under ₹8k
+      </button>
+
+      <button onclick="openWhatsApp('Affordable tiffin service for students nearby')"
+        class="p-4 bg-white rounded-xl shadow hover:shadow-lg text-left">
+        🍱 Affordable student tiffin services
+      </button>
+
+      <button onclick="openWhatsApp('Freelance web developer in Bangalore')"
+        class="p-4 bg-white rounded-xl shadow hover:shadow-lg text-left">
+        💻 Freelance web developers nearby
+      </button>
+
+      <button onclick="openWhatsApp('Laptop repair shop near me')"
+        class="p-4 bg-white rounded-xl shadow hover:shadow-lg text-left">
+        🔧 Laptop repair nearby
+      </button>
+
+      <button onclick="openWhatsApp('Part time jobs for students in Bangalore')"
+        class="p-4 bg-white rounded-xl shadow hover:shadow-lg text-left">
+        💼 Part-time jobs for students
+      </button>
+
+    </div>
+
+    <p class="text-center text-sm text-gray-500 mt-6">
+      Built as an experimental awareness tool for Bino
+    </p>
+  </div>
+
+  <script>
+    function openWhatsApp(query) {
+      const phone = "918762192191"; // Bino number
+      const url = `https://wa.me/${phone}?text=${encodeURIComponent(query)}`;
+      window.open(url, "_blank");
+    }
+  </script>
+
+</body>
+</html>
